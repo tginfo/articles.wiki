@@ -1,4 +1,4 @@
-Welcome to [@tginfo](https://t.me/tginfoen) wiki. Out volunteers translate our articles to their languages here.
+Welcome to [@tginfo](https://t.me/tginfoen) wiki. Our volunteers translate our articles to their languages here.
 
 > [!TIP]
 > You can join our effort, ask to become a volunteer in your language in [@infowritebot](https://t.me/infowritebot).
